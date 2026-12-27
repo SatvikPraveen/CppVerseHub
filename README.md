@@ -231,3 +231,7 @@ Report security issues as described in [SECURITY.md](SECURITY.md).
 ## License
 
 Released under the [MIT License](LICENSE). Copyright © 2025-2026 Satvik Praveen.
+
+---
+
+If this was useful, a star helps others find it.
